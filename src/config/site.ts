@@ -4,6 +4,9 @@ import myPhoto from "../assets/my_photo.jpeg";
 import aiRewriterMockup from "../assets/ai-text-rewriter.png";
 import geminiChatMockup from "../assets/gemini-chat.png";
 
+const summary =
+  "Software Engineer with 4+ years of experience building scalable enterprise applications across frontend architecture and backend services using React, TypeScript, and Golang. Proven track record of owning complex security-focused products end-to-end, including role-based access control, developer platforms, and micro-frontend architectures. Experienced in defining API contracts, building Backend for Frontend (BFF) services, integrating product analytics, and leveraging AI-assisted engineering workflows to accelerate large-scale migrations and maintain high code quality.";
+
 export const siteConfig = {
   // Website Theme configurable from this single place
   themes: {
@@ -40,9 +43,9 @@ export const siteConfig = {
   // Hero Section
   hero: {
     name: "HIMANSHU ARORA",
-    role: "Frontend Engineer | React, TypeScript & Golang",
+    role: "Software Engineer | React, TypeScript & Golang",
     location: "India",
-    description: "Frontend Engineer with 4+ years of experience building scalable enterprise applications using React and TypeScript. Experienced in developing security-focused products, including role-based access control, developer platforms, and micro-frontend applications. Recently expanded into backend development with Go by building Backend for Frontend (BFF) APIs that aggregate and optimize data from multiple services. Enjoy collaborating across engineering and product teams to design maintainable solutions with a strong focus on architecture, performance, and user experience.",
+    description: summary,
     imageSrc: myPhoto, 
     primaryCta: {
       label: "View My Work",
@@ -57,15 +60,15 @@ export const siteConfig = {
   // About Section
   about: {
     title: "About Me",
-    biography: "Frontend Engineer with 4+ years of experience building scalable enterprise applications using React and TypeScript. Experienced in developing security-focused products, including role-based access control, developer platforms, and micro-frontend applications. Recently expanded into backend development with Go by building Backend for Frontend (BFF) APIs that aggregate and optimize data from multiple services. Enjoy collaborating across engineering and product teams to design maintainable solutions with a strong focus on architecture, performance, and user experience.",
+    biography: summary,
     skillsCategories: [
       {
         title: "Frontend",
-        skills: ["React", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Material UI"]
+        skills: ["React", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Material UI (MUI)"]
       },
       {
         title: "Backend",
-        skills: ["Golang", "REST APIs", "Backend for Frontend (BFF)"]
+        skills: ["Golang", "REST APIs", "API Contract Design", "Backend for Frontend (BFF)"]
       },
       {
         title: "Architecture",
@@ -73,15 +76,15 @@ export const siteConfig = {
       },
       {
         title: "Performance & Platform",
-        skills: ["Performance Optimization", "Virtualized Lists", "WebSockets", "D3.js"]
+        skills: ["Performance Optimization", "Virtualized Lists", "WebSockets", "D3.js", "Pendo Analytics"]
       },
       {
         title: "Security",
         skills: ["Role-Based Access Control (RBAC)", "Access Control Workflows", "Content Security Policy (CSP)"]
       },
       {
-        title: "Workflow",
-        skills: ["Git", "Agile Development", "Code Reviews", "HLD Documentation", "Product Discussions"]
+        title: "Workflow & AI Tooling",
+        skills: ["AI-Assisted Development (Kiro IDE)", "Git", "Agile Development", "Code Reviews", "HLD Documentation", "Cross-Functional Product Discussions"]
       }
     ],
     education: {
@@ -102,15 +105,17 @@ export const siteConfig = {
         location: "Bangalore",
         period: "June 2026 – Present",
         responsibilities: [
-          "Contributing to both frontend and backend development for the Access Control platform, expanding responsibilities beyond UI implementation.",
-          "Developed backend APIs in the Go-based Backend for Frontend (BFF) service, aggregating data from multiple upstream services, building bidirectional entity mappings, and introducing caching to improve response efficiency.",
-          "Developing the Arctic Wolf Developer Portal, delivering a unified experience for API discovery, documentation, and endpoint exploration.",
-          "Participating in product planning discussions to shape feature requirements before implementation and improve cross-functional collaboration.",
-          "Continuing to contribute to code reviews, frontend architecture discussions, and engineering best practices."
+          "Owned end-to-end frontend architecture and UI delivery (100%) for the Arctic Wolf Developer Portal, delivering a unified platform for API discovery, documentation, and endpoint exploration.",
+          "Defined and authored backend API contracts to align Go-based Backend for Frontend (BFF) development directly with UI requirements and data-fetching patterns.",
+          "Conducted technical and product decision calls with Product Management to shape feature requirements, resolve edge cases, and streamline cross-functional delivery.",
+          "Led the Developer Portal migration to a modern version of Material UI (MUI) using AI-assisted workflows (Kiro IDE), accelerating refactoring while maintaining strong test and code coverage.",
+          "Integrated Pendo analytics into the Developer Portal to track user behavior, feature adoption, and product engagement metrics.",
+          "Developed backend APIs in the Go-based BFF service for the Access Control platform, aggregating data from multiple upstream services, building bidirectional entity mappings, and introducing caching to improve response efficiency.",
+          "Contributed to code reviews, architecture discussions, and engineering best practices across the team."
         ]
       },
       {
-        role: "D2 (Developer)",
+        role: "Developer (D2)",
         company: "Arctic Wolf Networks",
         location: "Bangalore",
         period: "July 2025 – May 2026",
@@ -126,7 +131,7 @@ export const siteConfig = {
         ]
       },
       {
-        role: "Frontend Engineer → Senior Frontend Engineer",
+        role: "Software Engineer (Frontend) → Senior Frontend Engineer",
         company: "Privafy Technologies India Pvt. Ltd.",
         location: "Bangalore",
         period: "Aug 2022 – Jul 2025",
@@ -171,7 +176,7 @@ export const siteConfig = {
   // Contact Section
   contact: {
     title: "Get In Touch",
-    description: "I'm always open to discussing new opportunities, interesting projects, or just having a chat about frontend engineering. Whether you have a question or just want to say hi, my inbox is always open!",
+    description: "I'm always open to discussing new opportunities, interesting projects, or just having a chat about software engineering. Whether you have a question or just want to say hi, my inbox is always open!",
     email: "arorahimanshu.ha@gmail.com",
     phone: "+91 78140 89575",
     socialLinks: [

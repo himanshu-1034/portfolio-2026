@@ -1,6 +1,6 @@
 # Professional Developer Portfolio
 
-A sleek, modern, single-page application portfolio built for a Frontend Engineer. Designed for maximum configurability, stunning aesthetics, and buttery smooth animations.
+A sleek, modern, single-page application portfolio built for a Software Engineer. Designed for maximum configurability, stunning aesthetics, and buttery smooth animations.
 
 ## 🚀 Tech Stack
 - **Framework**: React 19 + TypeScript
